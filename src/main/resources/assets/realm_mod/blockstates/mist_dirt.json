@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "realm_mod:block/mist_dirt"
+      },
+      {
+        "model": "realm_mod:block/mist_dirt",
+        "y": 90
+      },
+      {
+        "model": "realm_mod:block/mist_dirt",
+        "y": 180
+      },
+      {
+        "model": "realm_mod:block/mist_dirt",
+        "y": 270
+      }
+    ]
+  }
+}

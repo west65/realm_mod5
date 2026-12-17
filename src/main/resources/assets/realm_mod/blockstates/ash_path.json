@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "realm_mod:block/ash_path"
+      },
+      {
+        "model": "realm_mod:block/ash_path",
+        "y": 90
+      },
+      {
+        "model": "realm_mod:block/ash_path",
+        "y": 180
+      },
+      {
+        "model": "realm_mod:block/ash_path",
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "realm_mod:block/chalk_hollow_slab"
+    },
+    "type=double": {
+      "model": "realm_mod:block/chalk_hollow"
+    },
+    "type=top": {
+      "model": "realm_mod:block/chalk_hollow_slab_top"
+    }
+  }
+}

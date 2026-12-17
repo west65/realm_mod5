@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "realm_mod:block/old_limemithirl_wet_slab"
+    },
+    "type=double": {
+      "model": "realm_mod:block/old_limemithirl_wet"
+    },
+    "type=top": {
+      "model": "realm_mod:block/old_limemithirl_wet_slab_top"
+    }
+  }
+}

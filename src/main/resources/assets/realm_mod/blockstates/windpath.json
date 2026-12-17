@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "realm_mod:block/windpath"
+      },
+      {
+        "model": "realm_mod:block/windpath",
+        "y": 90
+      },
+      {
+        "model": "realm_mod:block/windpath",
+        "y": 180
+      },
+      {
+        "model": "realm_mod:block/windpath",
+        "y": 270
+      }
+    ]
+  }
+}

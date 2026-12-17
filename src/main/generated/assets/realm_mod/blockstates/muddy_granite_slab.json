@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "realm_mod:block/muddy_granite_slab"
+    },
+    "type=double": {
+      "model": "realm_mod:block/muddy_granite"
+    },
+    "type=top": {
+      "model": "realm_mod:block/muddy_granite_slab_top"
+    }
+  }
+}

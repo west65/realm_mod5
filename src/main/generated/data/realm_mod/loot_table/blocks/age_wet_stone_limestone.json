@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "realm_mod:age_wet_stone_limestone"
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

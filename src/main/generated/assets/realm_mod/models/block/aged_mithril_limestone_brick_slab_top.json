@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "realm_mod:block/aged_mithril_limestone_brick",
+    "side": "realm_mod:block/aged_mithril_limestone_brick",
+    "top": "realm_mod:block/aged_mithril_limestone_brick"
+  }
+}

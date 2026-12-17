@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "realm_mod:block/grayvale"
+      },
+      {
+        "model": "realm_mod:block/grayvale",
+        "y": 90
+      },
+      {
+        "model": "realm_mod:block/grayvale",
+        "y": 180
+      },
+      {
+        "model": "realm_mod:block/grayvale",
+        "y": 270
+      }
+    ]
+  }
+}

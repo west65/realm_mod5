@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "realm_mod:block/old_limestone_wet_slab"
+    },
+    "type=double": {
+      "model": "realm_mod:block/old_limestone_wet"
+    },
+    "type=top": {
+      "model": "realm_mod:block/old_limestone_wet_slab_top"
+    }
+  }
+}

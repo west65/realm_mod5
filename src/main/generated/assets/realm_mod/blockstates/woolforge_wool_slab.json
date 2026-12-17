@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "realm_mod:block/woolforge_wool_slab"
+    },
+    "type=double": {
+      "model": "realm_mod:block/woolforge_wool"
+    },
+    "type=top": {
+      "model": "realm_mod:block/woolforge_wool_slab_top"
+    }
+  }
+}

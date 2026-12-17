@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "realm_mod:block/hearthwool",
+    "side": "realm_mod:block/hearthwool",
+    "top": "realm_mod:block/hearthwool"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "realm_mod:block/mistroot_way"
+      },
+      {
+        "model": "realm_mod:block/mistroot_way",
+        "y": 90
+      },
+      {
+        "model": "realm_mod:block/mistroot_way",
+        "y": 180
+      },
+      {
+        "model": "realm_mod:block/mistroot_way",
+        "y": 270
+      }
+    ]
+  }
+}

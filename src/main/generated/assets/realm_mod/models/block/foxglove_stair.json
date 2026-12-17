@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "realm_mod:block/foxglove_plank",
+    "side": "realm_mod:block/foxglove_plank",
+    "top": "realm_mod:block/foxglove_plank"
+  }
+}

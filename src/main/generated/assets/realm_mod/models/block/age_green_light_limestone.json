@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "realm_mod:block/age_green_light_limestone"
+  }
+}

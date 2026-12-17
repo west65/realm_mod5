@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "realm_mod:block/ironfleece",
+    "side": "realm_mod:block/ironfleece",
+    "top": "realm_mod:block/ironfleece"
+  }
+}

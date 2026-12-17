@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "realm_mod:block/red_aged_limestone_slab"
+    },
+    "type=double": {
+      "model": "realm_mod:block/red_aged_limestone"
+    },
+    "type=top": {
+      "model": "realm_mod:block/red_aged_limestone_slab_top"
+    }
+  }
+}

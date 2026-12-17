@@ -1,0 +1,71 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "realm_mod:block/ruby_pile",
+		"particle": "realm_mod:block/ruby_pile"
+	},
+	"elements": [
+		{
+			"from": [3, 0, 6],
+			"to": [8, 2, 8],
+			"rotation": {"angle": 5, "axis": "z", "origin": [6, 0, 6]},
+			"faces": {
+				"north": {"uv": [0, 0, 5, 2], "texture": "#0"},
+				"east": {"uv": [10, 10, 12, 12], "texture": "#0"},
+				"south": {"uv": [0, 2, 5, 4], "texture": "#0"},
+				"west": {"uv": [0, 11, 2, 13], "texture": "#0"},
+				"up": {"uv": [0, 4, 5, 6], "texture": "#0"},
+				"down": {"uv": [5, 0, 10, 2], "texture": "#0"}
+			}
+		},
+		{
+			"from": [6, 0, 1],
+			"to": [8, 2, 6],
+			"rotation": {"angle": 7.5, "axis": "x", "origin": [6, 0, 4]},
+			"faces": {
+				"north": {"uv": [2, 11, 4, 13], "texture": "#0"},
+				"east": {"uv": [5, 2, 10, 4], "texture": "#0"},
+				"south": {"uv": [12, 4, 14, 6], "texture": "#0"},
+				"west": {"uv": [5, 4, 10, 6], "texture": "#0"},
+				"up": {"uv": [0, 6, 2, 11], "texture": "#0"},
+				"down": {"uv": [2, 6, 4, 11], "texture": "#0"}
+			}
+		},
+		{
+			"from": [8, 0, 6],
+			"to": [13, 2, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 6]},
+			"faces": {
+				"north": {"uv": [4, 6, 9, 8], "texture": "#0"},
+				"east": {"uv": [8, 12, 10, 14], "texture": "#0"},
+				"south": {"uv": [4, 8, 9, 10], "texture": "#0"},
+				"west": {"uv": [10, 12, 12, 14], "texture": "#0"},
+				"up": {"uv": [9, 6, 14, 8], "texture": "#0"},
+				"down": {"uv": [9, 8, 14, 10], "texture": "#0"}
+			}
+		},
+		{
+			"from": [6, 0, 8],
+			"to": [8, 2, 12],
+			"rotation": {"angle": -10, "axis": "x", "origin": [6, 0, 8]},
+			"faces": {
+				"north": {"uv": [10, 4, 12, 6], "texture": "#0"},
+				"east": {"uv": [10, 0, 14, 2], "texture": "#0"},
+				"south": {"uv": [8, 10, 10, 12], "texture": "#0"},
+				"west": {"uv": [10, 2, 14, 4], "texture": "#0"},
+				"up": {"uv": [4, 10, 6, 14], "texture": "#0"},
+				"down": {"uv": [6, 10, 8, 14], "texture": "#0"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "voxelshape",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2, 3]
+		}
+	]
+}

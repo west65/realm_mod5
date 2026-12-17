@@ -1,0 +1,85 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"0": "realm_mod:block/small2_light_crystal_crate",
+		"particle": "realm_mod:block/small2_light_crystal_crate"
+	},
+	"elements": [
+		{
+			"from": [4, 0, 0],
+			"to": [11, 8, 1],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 3]},
+			"faces": {
+				"north": {"uv": [0, 0, 4, 3.75], "texture": "#0"},
+				"east": {"uv": [12, 1.5, 12.25, 5.25], "texture": "#missing"},
+				"south": {"uv": [0, 3.75, 4, 7.5], "texture": "#0"},
+				"west": {"uv": [12.25, 1.5, 12.5, 5.25], "texture": "#0"},
+				"up": {"uv": [11.75, 10.75, 15.75, 11], "texture": "#0"},
+				"down": {"uv": [11.75, 11, 15.75, 11.25], "texture": "#0"}
+			}
+		},
+		{
+			"from": [5, 0, 15],
+			"to": [11, 8, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 15]},
+			"faces": {
+				"north": {"uv": [4, 0, 8, 3.75], "texture": "#0"},
+				"east": {"uv": [12.5, 1.5, 12.75, 5.25], "texture": "#missing"},
+				"south": {"uv": [4, 3.75, 8, 7.5], "texture": "#0"},
+				"west": {"uv": [12.75, 1.5, 13, 5.25], "texture": "#missing"},
+				"up": {"uv": [12, 0, 16, 0.25], "texture": "#0"},
+				"down": {"uv": [12, 0.25, 16, 0.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [6, 0, 0],
+			"to": [21, 8, 1],
+			"rotation": {"x": 0, "y": -90, "z": 0, "origin": [5, 0, 0]},
+			"faces": {
+				"north": {"uv": [0, 7.5, 4, 11.25], "texture": "#0"},
+				"east": {"uv": [13, 1.5, 13.25, 5.25], "texture": "#0"},
+				"south": {"uv": [4, 7.5, 8, 11.25], "texture": "#0"},
+				"west": {"uv": [13.25, 1.5, 13.5, 5.25], "texture": "#missing"},
+				"up": {"uv": [12, 0.5, 16, 0.75], "texture": "#0"},
+				"down": {"uv": [12, 0.75, 16, 1], "texture": "#0"}
+			}
+		},
+		{
+			"from": [11, 0, 16],
+			"to": [27, 8, 17],
+			"rotation": {"x": 0, "y": 90, "z": 0, "origin": [11, 0, 16]},
+			"faces": {
+				"north": {"uv": [8, 0, 12, 3.75], "texture": "#0"},
+				"east": {"uv": [13.5, 1.5, 13.75, 5.25], "texture": "#0"},
+				"south": {"uv": [8, 3.75, 12, 7.5], "texture": "#0"},
+				"west": {"uv": [13.75, 1.5, 14, 5.25], "texture": "#0"},
+				"up": {"uv": [12, 1, 16, 1.25], "texture": "#0"},
+				"down": {"uv": [12, 1.25, 16, 1.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [5, 0, 1],
+			"to": [11, 7, 15],
+			"rotation": {"angle": 0, "axis": "y", "origin": [1, 0, -1]},
+			"faces": {
+				"north": {"uv": [3.75, 11.25, 7.5, 14.5], "texture": "#missing"},
+				"east": {"uv": [7.5, 11.25, 11.25, 14.5], "texture": "#missing"},
+				"south": {"uv": [11.25, 11.25, 15, 14.5], "texture": "#missing"},
+				"west": {"uv": [11.75, 7.5, 15.5, 10.75], "texture": "#missing"},
+				"up": {"uv": [8, 7.5, 11.75, 11.25], "texture": "#0"},
+				"down": {"uv": [0, 11.25, 3.75, 15], "texture": "#0"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "voxelshape",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2, 3, 4]
+		}
+	]
+}

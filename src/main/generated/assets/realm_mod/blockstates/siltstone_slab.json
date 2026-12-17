@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "realm_mod:block/siltstone_slab"
+    },
+    "type=double": {
+      "model": "realm_mod:block/siltstone"
+    },
+    "type=top": {
+      "model": "realm_mod:block/siltstone_slab_top"
+    }
+  }
+}

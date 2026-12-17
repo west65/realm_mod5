@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "realm_mod:block/red_weather_limestone",
+    "side": "realm_mod:block/red_weather_limestone",
+    "top": "realm_mod:block/red_weather_limestone"
+  }
+}

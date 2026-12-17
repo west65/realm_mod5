@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "realm_mod:block/old_limestone_wet",
+    "side": "realm_mod:block/old_limestone_wet",
+    "top": "realm_mod:block/old_limestone_wet"
+  }
+}

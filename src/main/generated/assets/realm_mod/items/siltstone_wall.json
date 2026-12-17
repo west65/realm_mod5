@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "realm_mod:block/siltstone_wall_inventory"
+  }
+}

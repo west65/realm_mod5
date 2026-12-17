@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "realm_mod:block/elder_wool",
+    "side": "realm_mod:block/elder_wool",
+    "top": "realm_mod:block/elder_wool"
+  }
+}

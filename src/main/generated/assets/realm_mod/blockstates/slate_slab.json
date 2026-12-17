@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "realm_mod:block/slate_slab"
+    },
+    "type=double": {
+      "model": "realm_mod:block/slate"
+    },
+    "type=top": {
+      "model": "realm_mod:block/slate_slab_top"
+    }
+  }
+}

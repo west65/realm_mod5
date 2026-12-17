@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "realm_mod:block/weather_dark_limestone_yellow_slab"
+    },
+    "type=double": {
+      "model": "realm_mod:block/weather_dark_limestone_yellow"
+    },
+    "type=top": {
+      "model": "realm_mod:block/weather_dark_limestone_yellow_slab_top"
+    }
+  }
+}

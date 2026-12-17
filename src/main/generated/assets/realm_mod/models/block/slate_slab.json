@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "realm_mod:block/slate",
+    "side": "realm_mod:block/slate",
+    "top": "realm_mod:block/slate"
+  }
+}

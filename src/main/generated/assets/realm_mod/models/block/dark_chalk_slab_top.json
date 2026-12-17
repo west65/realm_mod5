@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "realm_mod:block/dark_chalk",
+    "side": "realm_mod:block/dark_chalk",
+    "top": "realm_mod:block/dark_chalk"
+  }
+}

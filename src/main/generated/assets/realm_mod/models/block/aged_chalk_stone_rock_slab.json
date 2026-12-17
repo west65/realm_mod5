@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "realm_mod:block/aged_chalk_stone_rock",
+    "side": "realm_mod:block/aged_chalk_stone_rock",
+    "top": "realm_mod:block/aged_chalk_stone_rock"
+  }
+}

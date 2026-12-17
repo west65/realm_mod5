@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "realm_mod:block/echo_trail"
+      },
+      {
+        "model": "realm_mod:block/echo_trail",
+        "y": 90
+      },
+      {
+        "model": "realm_mod:block/echo_trail",
+        "y": 180
+      },
+      {
+        "model": "realm_mod:block/echo_trail",
+        "y": 270
+      }
+    ]
+  }
+}

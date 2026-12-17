@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "realm_mod:block/weather_mithril_limestone_slab"
+    },
+    "type=double": {
+      "model": "realm_mod:block/weather_mithril_limestone"
+    },
+    "type=top": {
+      "model": "realm_mod:block/weather_mithril_limestone_slab_top"
+    }
+  }
+}
